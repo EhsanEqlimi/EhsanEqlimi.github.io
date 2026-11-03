@@ -24,7 +24,7 @@ I first discussed cross-spectrum and coherence in EEG in my 2018 PhD progress re
 
 - **PDF:** [View the document](https://drive.google.com/file/d/1bfLubvkt43VaJ6wpPj8LKAhvhSeWkeXt/view?usp=drive_link)
 
-#**EEG Time-Frequency Representation for Envelope Following Responses (EFR)**
+**EEG Time-Frequency Representation for Envelope Following Responses (EFR)**
 *2018 | WAVES Group, Ghent University, Belgium*
 
 This tutorial is part of the supplementary material for my PhD thesis. It covers EEG time-frequency representations in the context of the Envelope Following Response (EFR), also known as the Frequency Following Response (FFR). Topics include induced and evoked responses, as well as phase-locked and non-phase-locked power.
