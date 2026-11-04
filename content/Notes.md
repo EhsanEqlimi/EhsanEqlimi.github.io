@@ -39,3 +39,17 @@ A practical tutorial on using Git and GitHub in research projects. It covers the
 The repository contains the tutorial, MATLAB code, and a PDF version.
 
 - **GitHub repository:** [Git and GitHub for Research Labs](https://github.com/EhsanEqlimi/GitHub_Notes)
+
+**Direction Invariant Inference for Heterogeneous Power Effects**  
+*October 2026 | Columbia University & NYSPI, NYC, USA*
+
+A statistical approach for studying condition effects in EEG when their direction varies across participants. For example, power or frequency may increase in some participants and decrease in others. When these differences are averaged, positive and negative changes can cancel each other out, even when individual changes are substantial.
+
+I use the mean absolute subject specific difference to measure the magnitude of condition effects across participants, without requiring them to have the same direction. I then use trial level condition label permutations within each participant to build a null distribution and assess whether the observed magnitude is larger than expected by chance.
+
+An important point is that zero is not the expected value of the mean absolute difference under the null hypothesis. Even without a true condition effect, random trial variation produces nonzero subject specific differences, which become positive when taking their absolute values. Therefore, the observed statistic is compared with a permutation based null distribution rather than directly with zero.
+
+The examples in the notes focus on power, but the approach may also make sense for other EEG measures, particularly peak frequency. It may be more directly relevant to peak frequency (or other representative features of frequency) than to power, but I do not make this distinction in the method (or, more generally, in my perspective, although I can understand why people might do so).
+
+
+- **PDF:** [View the tutorial](https://drive.google.com/file/d/1nJ0mb1EU50D2aOi4d_AzZwHCvi6cjZXz/view?usp=drive_link)
