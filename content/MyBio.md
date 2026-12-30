@@ -19,13 +19,6 @@ I earned my PhD in biomedical engineering (signal processing) at [Ghent Universi
 - Alpha oscillations during speech-in-noise processing in Parkinson’s disease
 - Neuroimaging data analysis, particularly fMRI, and brain connectivity
 
-**Previous experience**
-- Postdoctoral researcher at [EURECOM](https://www.eurecom.fr/), France: signal processing and machine learning
-- Postdoctoral researcher at [ULB](https://www.ulb.be), Belgium: medical image processing
-- Postdoctoral researcher at Ghent University and imec: EEG and speech signal processing
-- Data scientist at a hospital in Belgium: cancer data analysis
-- Researcher at the University of Tehran: neuroimaging, sparse coding and applied linear algebra
-- Four years as an industrial image processing engineer in medical and biometric applications
 
 I was also accepted for a postdoctoral position with the [Empenn](https://team.inria.fr/empenn/) team at [Inria](https://www.inria.fr/en) Rennes, affiliated with [IRISA](https://www.irisa.fr/en), to work on EEG–fMRI integration in the INCLUDE project, but chose Columbia.
 
