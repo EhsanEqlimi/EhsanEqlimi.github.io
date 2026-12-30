@@ -7,7 +7,7 @@ menu:
     weight: 1
 ---
 
-My name is Ehsan (احسان), pronounced [ʔehˈsɒːn] in IPA. Think “eh + SAHN,” with the emphasis on the second syllable. It is often mispronounced as [iːˈzɑːn] and misspelled as Eshan.
+My name is Ehsan (احسان), pronounced [/eh sa:n/] in IPA. Think “eh + SAHN,” with the emphasis on the second syllable. It is often mispronounced as [iːˈzɑːn] and misspelled as Eshan.
 
 I’m a postdoctoral researcher at the [Brain Rhythms Lab](https://www.haegenslab.com/people), [Columbia University](https://www.columbia.edu/), New York. My research is theoretical, with a strong emphasis on EEG signal processing. I study neural oscillations and their role in auditory neuroscience and cognition, drawing on stochastic processes, time-series analysis, linear algebra, mathematical modeling and machine learning.
 
