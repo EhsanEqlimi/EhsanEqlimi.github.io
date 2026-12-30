@@ -39,9 +39,9 @@ I was also accepted for a postdoctoral position with the [Empenn](https://team.i
 
 ## Education
 
--PhD in Biomedical Engineering (Signal Processing), Ghent University, Belgium
-MSc in Biomedical Engineering, Tehran University, Iran
-BSc in Electrical Engineering (minor in Biomedical Engineering track), Tabriz/Sahand University of Technology, Tabriz, Iran
+- PhD in Biomedical Engineering (Signal Processing), Ghent University, Belgium
+- MSc in Biomedical Engineering, Tehran University, Iran
+- BSc in Electrical Engineering (minor in Biomedical Engineering track), Tabriz/Sahand University of Technology, Tabriz, Iran
 
 ## Selected publications
 
