@@ -1,12 +1,13 @@
 ---
-title: "درباره من"
-lang: fa
-dir: rtl
-output: html_document
+title: "علاقه‌مند به تئوری و پایه‌ها"
+
+date: YYYY-MM-DD
+draft: false
+categories: ["Category"]
+weight: 1
+language: "fa"
+
 ---
-
-::: {dir="rtl"}
-
 پژوهشگر پسادکترا در [Columbia University](https://www.columbia.edu/) در نیویورک هستم و در [Brain Rhythms Lab](https://www.haegenslab.com/people) درباره نوسان‌های مغزی و پویایی‌های عصبی پژوهش می‌کنم.
 
 علاقه اصلی پژوهشی‌ام پردازش سیگنال، به‌ویژه سیگنال‌های EEG، و ارتباط نوسان‌های مغزی با فرایندهای شناختی است. برای مطالعه فعالیت مغز از تحلیل سری‌های زمانی، فرایندهای تصادفی، جبر خطی و مدل‌سازی ریاضی بهره می‌گیرم.
