@@ -11,7 +11,6 @@ My name is Ehsan (احسان), pronounced /eh sa:n/ in IPA. Think “eh + sun,�
 
 I’m a postdoctoral researcher at the [Brain Rhythms Lab](https://www.haegenslab.com/people), [Columbia University](https://www.columbia.edu/), New York. My research is theoretical, with a strong emphasis on EEG signal processing. I study neural oscillations and their role in cognition, drawing on stochastic processes, time-series analysis, linear algebra, mathematical modeling and machine learning.
 
-My CV is available [here](https://drive.google.com/file/d/17nVbXWf7b-gvgL6D21OhB7SRpguKX8LV/view?usp=drive_link).
 
 ## Research
 
