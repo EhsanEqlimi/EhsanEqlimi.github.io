@@ -9,23 +9,20 @@ menu:
 
 My name is Ehsan (احسان), pronounced /eh sa:n/ in IPA. Think “eh + sun,” with the emphasis on “sun.” It is often mispronounced as [iːˈzɑːn] and misspelled as Eshan.
 
-I’m a postdoctoral researcher at the [Brain Rhythms Lab](https://www.haegenslab.com/people), [Columbia University](https://www.columbia.edu/), New York. My research is theoretical, with a strong emphasis on EEG signal processing. I study neural oscillations and their role in cognition, drawing on stochastic processes, time-series analysis, linear algebra, mathematical modeling and machine learning.
+I’m a postdoctoral researcher at the [Brain Rhythms Lab](https://www.haegenslab.com/people), [Columbia University](https://www.columbia.edu/), in New York. My work is mostly theoretical, centred on EEG signal processing and neural oscillations. I’m interested in how these oscillations relate to cognition, and in the mathematical and statistical tools we can use to study them. My work draws on stochastic processes, time-series analysis, linear algebra, mathematical modelling and machine learning.
 
+During my PhD at Ghent University, I studied how learning from speech in environmental noise is reflected in EEG recordings. Two findings were particularly important:
 
-## Research
-
-My PhD research had two main outcomes:
-
-- Frequency-specific features of brain oscillations correlate with attentional engagement during speech perception.
-- Changes in EEG complexity over time can be used to quantify that engagement during speech listening.
+- Frequency-specific features of brain oscillations were associated with attentional engagement during speech perception.
+- Changes in EEG complexity over time provided another way to track attentional engagement during speech listening.
 
 My dissertation, *Exploring neural markers modulated by learning from speech in environmental noise using single-trial EEG* (Ghent University, 2022), is available [here](https://biblio.ugent.be/publication/01GJ5HTSJYBWAG656CTYKSG7A4) ([PDF](https://www.researchgate.net/publication/365565540_Exploring_neural_markers_modulated_by_learning_from_speech_in_environmental_noise_using_single-trial_EEG)).
 
-I have also worked on k-sparse component analysis, alpha oscillations in Parkinson’s disease, and neuroimaging data analysis, particularly fMRI.
+Along the way, I have also worked on k-sparse component analysis, alpha oscillations in Parkinson’s disease, and neuroimaging data analysis, particularly fMRI.
 
-I was also accepted for a postdoctoral position with the [Empenn](https://team.inria.fr/empenn/) team at [Inria](https://www.inria.fr/en) Rennes, affiliated with [IRISA](https://www.irisa.fr/en), to work on EEG–fMRI integration in the INCLUDE project, but chose Columbia.
+Before joining Columbia, I was accepted for a postdoctoral position with the [Empenn](https://team.inria.fr/empenn/) team at [Inria](https://www.inria.fr/en) Rennes, affiliated with [IRISA](https://www.irisa.fr/en). The project, INCLUDE, focused on EEG–fMRI integration. I eventually chose Columbia.
 
-## Experience
+My professional path has taken me through a few different fields and places:
 
 - **Current:** Postdoctoral researcher, [Brain Rhythms Lab](https://www.haegenslab.com/people), Columbia University
 - Postdoctoral researcher, signal processing and machine learning, [EURECOM](https://www.eurecom.fr/)
@@ -37,23 +34,22 @@ I was also accepted for a postdoctoral position with the [Empenn](https://team.i
 - Image processing engineer (biometrics), [Matiran](https://matiran.ir/about-matiran/)
 - Image processing engineer (biometrics), [Sciences Green/SGI](https://sgi.ir/?lang=en)
 
-## Education
+I have a PhD in Biomedical Engineering (Signal Processing) from Ghent University, Belgium, an MSc in Biomedical Engineering from Tehran University, Iran, and a BSc in Electrical Engineering (minor in Biomedical Engineering) from Tabriz/Sahand University of Technology, Iran.
 
-- PhD in Biomedical Engineering (Signal Processing), Ghent University, Belgium
-- MSc in Biomedical Engineering, Tehran University, Iran
-- BSc in Electrical Engineering (minor in Biomedical Engineering track), Tabriz/Sahand University of Technology, Tabriz, Iran
-
-## Selected publications
+A few selected publications:
 
 1. Eqlimi, E., Bockstael, A., De Coensel, B., Schönwiesner, M., Talsma, D., & Botteldooren, D. (2023). [Time course of EEG complexity reflects attentional engagement during listening to speech in noise](https://onlinelibrary.wiley.com/doi/10.1111/ejn.16159). *European Journal of Neuroscience*. [[PDF]](https://www.researchgate.net/publication/374638222_Time_course_of_EEG_complexity_reflects_attentional_engagement_during_listening_to_speech_in_noise)
+
 2. Eqlimi, E., Bockstael, A., De Coensel, B., Schönwiesner, M., Talsma, D., & Botteldooren, D. (2020). [EEG correlates of learning from speech presented in environmental noise](https://www.frontiersin.org/articles/10.3389/fpsyg.2020.01850/full). *Frontiers in Psychology*, 11, 1850.
+
 3. De Groote, E., Eqlimi, E., Bockstael, A., Botteldooren, D., Santens, P., & De Letter, M. (2021). [Parkinson’s disease affects the neural alpha oscillations associated with speech-in-noise processing](https://onlinelibrary.wiley.com/doi/abs/10.1111/ejn.15477). *European Journal of Neuroscience*, 54(9), 7355–7376. [[PDF]](https://www.researchgate.net/publication/354776930_Parkinson's_disease_affects_the_neural_alpha_oscillations_associated_with_speech-in-noise_processing)
+
 4. Eqlimi, E., Botteldooren, D., & Bockstael, A. (2019). [Evaluating potential EEG-indicators for auditory attention to speech in realistic environmental noise](https://pub.dega-akustik.de/ICA2019/data/articles/000994.pdf). *23rd International Congress on Acoustics*, Aachen, Germany.
 
-## Beyond research
+Outside research, I tend to gravitate towards things that help me understand how the world works. Philosophy, theoretical physics and mathematics occupy a fair amount of my reading time. I keep returning to Dostoevsky, and music is rarely far away.
 
-I’m into theory and understanding how systems work. I read philosophy, theoretical physics and mathematics, keep returning to Dostoevsky’s books, and always have music playing.
+Some playlists have become markers of different periods of my life:
 
 - PhD years: [Something is dancing in my brain](https://open.spotify.com/playlist/2ezdJcKNRJW1cQwrQqpxUx?si=233f1f68334c44c3)
 - After the PhD: [Mr.Fox](https://open.spotify.com/playlist/6R801YrXceGUgg3GrErbCm?si=6165dac48a804517) and [Under shower with open eyes](https://open.spotify.com/playlist/07fgbpqkXvKX9g9NcWno4X?si=98ca0687f0e74bbe)
-- Now: [Dublin Train](https://open.spotify.com/playlist/1SUMkcg1On6LHdQK37zhlt?si=44cb8dd810d041b1), matched to my daily moods
+- Now: [Dublin Train](https://open.spotify.com/playlist/1SUMkcg1On6LHdQK37zhlt?si=44cb8dd810d041b1), which tends to follow my daily moods.
