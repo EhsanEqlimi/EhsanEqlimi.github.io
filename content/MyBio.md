@@ -16,13 +16,12 @@ During my PhD at Ghent University in Belgium, I investigated how the brain handl
 
  I have worked on k-sparse component analysis, alpha oscillations in Parkinson’s disease, and neuroimaging analysis, particularly fMRI.
 
-In 2026, I was also offered a postdoctoral position with the [Empenn](https://team.inria.fr/empenn/) team at [Inria](https://www.inria.fr/en) Rennes (affiliated with [IRISA](https://www.irisa.fr/en)) to work on EEG–fMRI integration in the INCLUDE project. Even though my goal since 2013—when I began my journey in the industry—was to one day work at Inria, due to family circumstances I was unable to turn this position into a reality and instead chose to join Columbia.
+In 2026, I was also offered a postdoctoral position with the [Empenn](https://team.inria.fr/empenn/) team at [Inria](https://www.inria.fr/en) Rennes (affiliated with [IRISA](https://www.irisa.fr/en)) to work on EEG–fMRI integration in the INCLUDE project. Even though my goal since 2013 was to one day work at Inria, due to family circumstances I was unable to turn this position into a reality and instead chose to join Columbia.
 
-## Background
 
 Before my current role at Columbia’s [Brain Rhythms Lab](https://www.haegenslab.com/people), I held postdoctoral positions in signal processing and machine learning at [EURECOM](https://www.eurecom.fr/), in medical image processing at [ULB](https://www.ulb.be/en/ulb-homepage) ([BEAMS](https://beams.polytech.ulb.be/)), and in EEG signal processing at [UGent](https://www.ugent.be/en)/[imec](https://www.imec-int.com/en) ([WAVES](https://www.waves.intec.ugent.be/)), where I also completed my PhD. I have also worked as a data scientist at AZORG Hospital (formerly OLV) in Aalst, as a researcher in signal processing and applied linear algebra at [Tehran University](https://en.tums.ac.ir/en), and as an image processing engineer focusing on segmentation at [NRP](http://www.nrp-co.com/) and biometrics at [Matiran](https://matiran.ir/about-matiran/) and [Sciences Green/SGI](https://sgi.ir/?lang=en).
 
-I hold a PhD in Biomedical Engineering (Signal Processing) from Ghent University in Belgium, an MSc in Biomedical Engineering (Neuroimaging) from Tehran University in Iran, and a BSc in Electrical Engineering (Biomedical) from Sahand University of Technology in Iran.
+I hold a PhD in Biomedical Engineering (Signal Processing) from Ghent University in Belgium, an MSc in Biomedical Engineering from Tehran University in Iran, and a BSc in Electrical Engineering (Biomedical Engineering track) from Tabriz (formerly Sahand) University of Technology in Iran.
 
 ## Selected publications
 
