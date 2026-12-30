@@ -16,7 +16,7 @@ language: "fa"
 
 پس از EURECOM، برای یک موقعیت پسادکترا در [Inria](https://www.inria.fr/en) در رن فرانسه، در تیم [Empenn](https://team.inria.fr/empenn/) وابسته به آزمایشگاه [IRISA](https://www.irisa.fr/en)، پذیرفته شدم. قرار بود در پروژه INCLUDE (Integrating functional MRI and EEG with Carbon-wire Loops) روی ترکیب EEG و fMRI و توسعه روش‌هایی برای بهبود کیفیت ثبت سیگنال‌های مغزی کار کنم. اما پیش از شروع کار، پیشنهادی از Columbia University دریافت کردم و تصمیم گرفتم مسیر پژوهشی‌ام را در نیویورک ادامه دهم.
 
-مسیر پژوهشی‌ام با دکترای مهندسی پزشکی در [Ghent University](https://www.ugent.be/) آغاز شد، جایی تجربه‌های پژوهشی شامل یک دوره پست‌دکتری کوتاه در پردازش تصویر پزشکی در [Université libre de Bruxelles (ULB)](https://www.ulb.be)، فعالیت‌های دکتری و پست‌دکتری در [Ghent University](https://www.ugent.be) و [imec](https://www.imec-int.com) در حوزه EEG و ادراک گفتار، و یک دوره تحقیق در [University of Tehran](https://ut.ac.ir) در زمینه تصویربرداری عصبی و کدگذاری تنک است. پیش از آن نیز چهار سال در صنعت به‌عنوان مهندس پردازش تصویر و بینایی کامپیوتر فعالیت داشته‌ام.
+تجربه‌های پژوهشی شامل یک دوره پست‌دکتری کوتاه در پردازش تصویر پزشکی در [Université libre de Bruxelles (ULB)](https://www.ulb.be)، فعالیت‌های دکتری و پست‌دکتری در [Ghent University](https://www.ugent.be) و [imec](https://www.imec-int.com) در حوزه EEG و ادراک گفتار، و یک دوره تحقیق در [University of Tehran](https://ut.ac.ir) در زمینه تصویربرداری عصبی و کدگذاری تنک است. پیش از آن نیز چهار سال در صنعت به‌عنوان مهندس پردازش تصویر و بینایی کامپیوتر فعالیت داشته‌ام.
 
 دارای دکترای مهندسی پزشکی از [Ghent University](https://www.ugent.be) هستم و در کنار فعالیت‌های پژوهشی به فلسفه، ریاضیات و فیزیک نظری علاقه‌مندم.
 
