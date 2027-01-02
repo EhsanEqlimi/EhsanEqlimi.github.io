@@ -16,11 +16,9 @@ defaultContentLanguage = "en"
       [languages.en.params.homeInfoParams]
         Title = "Hi!"
         Content = """
+I have a keen interest in signal processing, linear algebra, machine learning, and the brain. With a background in electrical engineering (Biomedical Engineering track), an MSc in Biomedical Engineering from Tehran University of Medical Sciences, and a PhD in Biomedical Engineering (Signal Processing) from Ghent University, my research focuses on developing mathematical approaches to understand neural signals and brain dynamics.
 
-I have a keen interest in signal processing, linear algebra, machine learning, and the brain. With a background in biomedical engineering and training in signal processing, my research focuses on developing mathematical approaches to understand neural signals and brain dynamics.
-
-Broad interests in graph theory, sparsity, and optimization!
-
+MMy broader interests include graph theory, sparsity, optimization + all sorts of mathematical stuff, especially in electrical engineering.
 
 ---
 
