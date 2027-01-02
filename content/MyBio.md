@@ -6,7 +6,26 @@ menu:
   main:
     weight: 1
 ---
+I am a postdoctoral research scientist at [Columbia University](https://www.columbia.edu/) and the [New York State Psychiatric Institute](https://nyspi.org/) in New York City, working in the [Brain Rhythms Lab](https://www.haegenslab.com/people) (since 1 June 2026). My work is theoretical, with a strong focus on EEG signal processing. I study neural oscillations and their role in cognition using stochastic processes, time-series analysis, linear algebra, mathematical modeling, and machine learning.
 
+Earlier in 2026, I was offered a postdoctoral position with the [Empenn](https://team.inria.fr/empenn/) team at [Inria Rennes](https://www.inria.fr/en), within [IRISA](https://www.irisa.fr/en), to work on EEG–fMRI integration in the INCLUDE project. Although working at Inria had been a goal of mine since 2013, particular circumstances led me to choose Columbia instead.
+
+Before that, I was a postdoctoral fellow with the [RobustML Research Group](https://github.com/robustml-eurecom) at [EURECOM](https://www.eurecom.fr/en), in the Sophia Antipolis technology park near Nice, France. Before that, I was a data scientist in the Data and Quality Department's data science team at [AZORG Hospital](https://www.azorg.be/), formerly OLV Hospital (Feb 2023–Jun 2025), for 2.5 years. Earlier, I held a postdoctoral position in medical image processing at [ULB](https://www.ulb.be/en/ulb-homepage), within the [BEAMS](https://beams.polytech.ulb.be/) research group. Before that, I was a postdoctoral researcher in EEG signal processing with the [WAVES research group](https://www.waves.intec.ugent.be/) at [Ghent University](https://www.ugent.be/en), in collaboration with [imec](https://www.imec-int.com/en). I also completed my PhD in Biomedical Engineering (Signal Processing) in the same group (Nov 2017–2022) at Ghent University, Ghent, Belgium.
+
+Before my PhD, I was a predoctoral researcher in signal processing and applied linear algebra at [Tehran University of Medical Sciences](https://en.tums.ac.ir/en). Earlier, I worked as an image processing engineer focusing on segmentation at [NRP](http://www.nrp-co.com/), followed by work in biometrics  at [Matiran](https://matiran.ir/about-matiran/) and [Sciences Green (SGI)](https://sgi.ir/?lang=en) as an image processing engineer and developer .
+
+During my PhD, I investigated how the brain processes speech in noise. My work showed that frequency-specific features of brain oscillations correlate with attentional engagement during speech perception, and that changes in EEG complexity over time can quantify this engagement. My 2022 dissertation, *Exploring neural markers modulated by learning from speech in environmental noise using single-trial EEG*, is available [here](https://biblio.ugent.be/publication/01GJ5HTSJYBWAG656CTYKSG7A4) ([PDF](https://www.researchgate.net/publication/365565540_Exploring_neural_markers_modulated_by_learning_from_speech_in_environmental_noise_using_single-trial_EEG)).
+
+I have also worked on k-sparse component analysis, alpha oscillations in Parkinson’s disease, and neuroimaging, particularly fMRI. 
+
+I hold a PhD in Biomedical Engineering (Signal Processing) from Ghent University, an MSc in Biomedical Engineering from Tehran University, and a BSc in Electrical Engineering (Biomedical Engineering track) from Tabriz University of Technology, formerly Sahand University of Technology.
+
+My name is Ehsan (احسان), pronounced /eh sa:n/ in IPA, like “eh + sun,” with the emphasis on “sun.” It is often mispronounced as [iːˈzɑːn] and misspelled as Eshan.
+
+Outside of academia, I am drawn to theory and figuring out how systems behave. I read philosophy, theoretical physics, and mathematics, keep returning to Dostoevsky, and almost always have music playing. Different stretches of the past few years have their own playlists: [Something is dancing in my brain](https://open.spotify.com/playlist/2ezdJcKNRJW1cQwrQqpxUx?si=233f1f68334c44c3) from my PhD years, [Mr.Fox](https://open.spotify.com/playlist/6R801YrXceGUgg3GrErbCm?si=6165dac48a804517) and [Under shower with open eyes](https://open.spotify.com/playlist/07fgbpqkXvKX9g9NcWno4X?si=98ca0687f0e74bbe) from the time right after, and currently [Dublin Train](https://open.spotify.com/playlist/1SUMkcg1On6LHdQK37zhlt?si=44cb8dd810d041b1), matched to my daily moods.
+
+
+<!--
 My name is Ehsan (احسان), pronounced /eh sa:n/ in IPA, like “eh + sun,” with the emphasis on “sun.” It is often mispronounced as [iːˈzɑːn] and misspelled as Eshan.
 
 I am a postdoctoral researcher at the [Brain Rhythms Lab](https://www.haegenslab.com/people) at [Columbia University](https://www.columbia.edu/) in New York. My work is theoretical with a strong focus on EEG signal processing: I study neural oscillations and their role in cognition using stochastic processes, time-series analysis, linear algebra, mathematical modeling, and machine learning. 
@@ -32,3 +51,4 @@ I hold a PhD in Biomedical Engineering (Signal Processing) from Ghent University
 
 
 Outside of academia, I am drawn to theory and figuring out how systems behave. I read philosophy, theoretical physics, and mathematics, keep returning to Dostoevsky, and almost always have music playing. Different stretches of the past few years have their own playlists: [Something is dancing in my brain](https://open.spotify.com/playlist/2ezdJcKNRJW1cQwrQqpxUx?si=233f1f68334c44c3) from my PhD years, [Mr.Fox](https://open.spotify.com/playlist/6R801YrXceGUgg3GrErbCm?si=6165dac48a804517) and [Under shower with open eyes](https://open.spotify.com/playlist/07fgbpqkXvKX9g9NcWno4X?si=98ca0687f0e74bbe) from the time right after, and currently [Dublin Train](https://open.spotify.com/playlist/1SUMkcg1On6LHdQK37zhlt?si=44cb8dd810d041b1), matched to my daily moods.
+-->
